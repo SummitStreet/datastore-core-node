@@ -1,13 +1,23 @@
 {
-  "name": "sst-datastore-core-node",
-  "version": "1.0.0",
+  "name": "@summitstreet/datastore-core-node",
+  "version": "1.1.0",
   "description": "The Core DataStore SDK for Node is a framework for building services that interact with datastores.",
   "main": "dist/index.js",
   "type": "module",
-  "types": "dist/index.d.js",
+  "types": "dist/index.d.ts",
   "files": [
     "dist"
   ],
+  "engines": {
+    "node": "24.x"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SummitStreet/datastore-core-node.git "
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
   "scripts": {
     "build": "tsc",
     "dev": "concurrently \"npx tsc --watch\" \"nodemon -q dist/index.js\"",
@@ -24,7 +34,7 @@
   "license": "MIT",
   "devDependencies": {
     "@tsconfig/node-ts": "23.6.2",
-    "@tsconfig/node23": "23.0.3",
+    "@tsconfig/node24": "24.0.3",
     "@types/geojson": "^7946.0.10",
     "@types/jest": "30.0.0",
     "@types/node": "24.10.1",

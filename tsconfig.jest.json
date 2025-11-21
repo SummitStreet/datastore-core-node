@@ -1,22 +1,14 @@
 {
+  "extends": "@tsconfig/node24/tsconfig.json",
   "include": ["test/**/*.ts"],
   "exclude": ["node_modules", "dist"],
   "compilerOptions": {
-    "target": "es2022",
-    "module": "NodeNext",
-    "lib": [
-      "es2022",
-    ],
-    "strict": true,
-    "rootDir": "./",
-    "forceConsistentCasingInFileNames": true,
-    "noEmit": true,
     "allowImportingTsExtensions": true,
-    "noImplicitAny": true,
-    "typeRoots": ["./node_modules/@types", "./**/typescript/**/*.d.ts"],
-    "noUncheckedIndexedAccess": true,
     "erasableSyntaxOnly": true,
-    "esModuleInterop": true,
-  },
-  "extends": "@tsconfig/node23/tsconfig.json"
+    "forceConsistentCasingInFileNames": true,
+    "noImplicitAny": true,
+    "noUncheckedIndexedAccess": true,
+    "rootDir": "./",
+    "typeRoots": ["./node_modules/@types"]
+  }
 }

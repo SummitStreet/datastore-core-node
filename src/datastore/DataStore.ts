@@ -32,7 +32,14 @@
  * Specifies the APIs required to perform data query, data manipulation, and
  * data control operations within an underlying datastore.
  */
-export default abstract class DataStore<T> {
+export default class DataStore<T> {
+  static readonly name: string = "DataStore";
+
+  /**
+   * Constructs a new instance of the DataStore class.
+   */
+  constructor() {}
+
   /**
    * Creates an entity in the underlying datastore.
    *
@@ -47,7 +54,11 @@ export default abstract class DataStore<T> {
    * @throws DataStoreError
    *    Thrown if the transaction resulted in an error.
    */
-  abstract create(object: T): Promise<T | undefined>;
+  async create(object: T): Promise<T | undefined> {
+    return new Promise(resolve => {
+      resolve(object);
+    });
+  }
 
   /**
    * Deletes an entity from the underlying datastore.
@@ -63,7 +74,11 @@ export default abstract class DataStore<T> {
    * @throws DataStoreError
    *    Thrown if the transaction resulted in an error.
    */
-  abstract delete(object: T): Promise<T | undefined>;
+  async delete(object: T): Promise<T | undefined> {
+    return new Promise(resolve => {
+      resolve(object);
+    });
+  }
 
   /**
    * Retrieves an entity from the underlying datastore.
@@ -79,7 +94,11 @@ export default abstract class DataStore<T> {
    * @throws DataStoreError
    *    Thrown if the transaction resulted in an error.
    */
-  abstract retrieve(object: T): Promise<T | undefined>;
+  async retrieve(object: T): Promise<T | undefined> {
+    return new Promise(resolve => {
+      resolve(object);
+    });
+  }
 
   /**
    * Updates an entity in the underlying datastore.
@@ -95,5 +114,9 @@ export default abstract class DataStore<T> {
    * @throws DataStoreError
    *    Thrown if the transaction resulted in an error.
    */
-  abstract update(object: T): Promise<T | undefined>;
+  async update(object: T): Promise<T | undefined> {
+    return new Promise(resolve => {
+      resolve(object);
+    });
+  }
 }

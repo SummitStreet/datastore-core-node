@@ -1,28 +1,21 @@
 {
+  "extends": "@tsconfig/node24/tsconfig.json",
   "include": ["src/**/*.ts"],
   "exclude": ["node_modules", "dist"],
   "compilerOptions": {
-    "target": "es2022",
-    "module": "NodeNext",
-    "lib": [
-      "es2022",
-    ],
-    "strict": true,
-    "rootDir": "./src",
+    "allowImportingTsExtensions": true,
     "declaration": true,
     "declarationMap": true,
-    "sourceMap": true,
+    "erasableSyntaxOnly": true,
+    "isolatedModules": true,
     "outDir": "./dist",
     "forceConsistentCasingInFileNames": true,
-    "allowImportingTsExtensions": true,
     "noImplicitAny": true,
-    "typeRoots": ["./node_modules/@types", "./**/typescript/**/*.d.ts"],
     "noUncheckedIndexedAccess": true,
-    "isolatedModules": true,
-    "esModuleInterop": true,
     "rewriteRelativeImportExtensions": true,
-    "erasableSyntaxOnly": true,
-    "verbatimModuleSyntax": true
-  },
-  "extends": "@tsconfig/node23/tsconfig.json"
+    "rootDir": "./src",
+    "sourceMap": true,
+    "typeRoots": ["./node_modules/@types", "./**/typescript/**/*.d.ts"],
+    "verbatimModuleSyntax": true,
+  }
 }
