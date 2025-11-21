@@ -25,12 +25,11 @@
  * @file
  * Defines all module exports.
  */
-import { DataStoreError } from "./datastore/DataStoreError.ts";
-import { DATASTORE_COMMAND_ERROR, DATASTORE_CONNECTION_ERROR, DATASTORE_CREATE_ERROR, DATASTORE_DELETE_ERROR, DATASTORE_RETRIEVE_ERROR, DATASTORE_UNKNOWN_ERROR, DATASTORE_UPDATE_ERROR, type DataStoreErrorType } from "./datastore/DataStoreError.ts";
+import DataStore from "./datastore/DataStore.ts";
+import { DATASTORE_COMMAND_ERROR, DATASTORE_CONNECTION_ERROR, DATASTORE_CREATE_ERROR, DATASTORE_DELETE_ERROR, DATASTORE_RETRIEVE_ERROR, DATASTORE_UNKNOWN_ERROR, DATASTORE_UPDATE_ERROR, DataStoreError, type DataStoreErrorType } from "./datastore/DataStoreError.ts";
 import PostgreSqlDataStore from "./datastore/postgres/PostgreSqlDataStore.ts";
 import type { PostgreSqlDataStoreConfiguration } from "./datastore/postgres/Types.ts";
 import S3DataStore from "./datastore/s3/S3DataStore.ts";
 import type { S3DataStoreConfiguration, S3DataStoreObject, S3DataStoreObjectType } from "./datastore/s3/Types.ts";
-export { DATASTORE_COMMAND_ERROR, DATASTORE_CONNECTION_ERROR, DATASTORE_CREATE_ERROR, DATASTORE_DELETE_ERROR, DATASTORE_RETRIEVE_ERROR, DATASTORE_UNKNOWN_ERROR, DATASTORE_UPDATE_ERROR, DataStoreError, PostgreSqlDataStore, S3DataStore };
-export type { DataStoreErrorType, PostgreSqlDataStoreConfiguration, S3DataStoreConfiguration, S3DataStoreObject, S3DataStoreObjectType };
+export { DataStore, DATASTORE_COMMAND_ERROR, DATASTORE_CONNECTION_ERROR, DATASTORE_CREATE_ERROR, DATASTORE_DELETE_ERROR, DATASTORE_RETRIEVE_ERROR, DATASTORE_UNKNOWN_ERROR, DATASTORE_UPDATE_ERROR, DataStoreError, type DataStoreErrorType, PostgreSqlDataStore, type PostgreSqlDataStoreConfiguration, S3DataStore, type S3DataStoreConfiguration, type S3DataStoreObject, type S3DataStoreObjectType };
 //# sourceMappingURL=index.d.ts.map

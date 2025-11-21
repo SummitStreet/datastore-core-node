@@ -31,7 +31,12 @@
  * Specifies the APIs required to perform data query, data manipulation, and
  * data control operations within an underlying datastore.
  */
-export default abstract class DataStore<T> {
+export default class DataStore<T> {
+    static readonly name: string;
+    /**
+     * Constructs a new instance of the DataStore class.
+     */
+    constructor();
     /**
      * Creates an entity in the underlying datastore.
      *
@@ -46,7 +51,7 @@ export default abstract class DataStore<T> {
      * @throws DataStoreError
      *    Thrown if the transaction resulted in an error.
      */
-    abstract create(object: T): Promise<T | undefined>;
+    create(object: T): Promise<T | undefined>;
     /**
      * Deletes an entity from the underlying datastore.
      *
@@ -61,7 +66,7 @@ export default abstract class DataStore<T> {
      * @throws DataStoreError
      *    Thrown if the transaction resulted in an error.
      */
-    abstract delete(object: T): Promise<T | undefined>;
+    delete(object: T): Promise<T | undefined>;
     /**
      * Retrieves an entity from the underlying datastore.
      *
@@ -76,7 +81,7 @@ export default abstract class DataStore<T> {
      * @throws DataStoreError
      *    Thrown if the transaction resulted in an error.
      */
-    abstract retrieve(object: T): Promise<T | undefined>;
+    retrieve(object: T): Promise<T | undefined>;
     /**
      * Updates an entity in the underlying datastore.
      *
@@ -91,6 +96,6 @@ export default abstract class DataStore<T> {
      * @throws DataStoreError
      *    Thrown if the transaction resulted in an error.
      */
-    abstract update(object: T): Promise<T | undefined>;
+    update(object: T): Promise<T | undefined>;
 }
 //# sourceMappingURL=DataStore.d.ts.map

@@ -32,5 +32,86 @@
  * data control operations within an underlying datastore.
  */
 export default class DataStore {
+    static name = "DataStore";
+    /**
+     * Constructs a new instance of the DataStore class.
+     */
+    constructor() { }
+    /**
+     * Creates an entity in the underlying datastore.
+     *
+     * @param <T>
+     *    The type of object to be created.
+     * @param object
+     *    An object of type T that will be persisted in the underlying datastore.
+     *    The object should contain the state required to successfully create the
+     *    corresponding entity.
+     * @returns
+     *    An object of type T that was persisted in the underlying datastore.
+     * @throws DataStoreError
+     *    Thrown if the transaction resulted in an error.
+     */
+    async create(object) {
+        return new Promise(resolve => {
+            resolve(object);
+        });
+    }
+    /**
+     * Deletes an entity from the underlying datastore.
+     *
+     * @param <T>
+     *    The type of object to be deleted.
+     * @param object
+     *    An object of type T that will be removed from the underlying data store.
+     *    The object should contain the state required to successfully delete the
+     *    corresponding entity.
+     * @returns
+     *    An object of type T that was removed from the underlying datastore.
+     * @throws DataStoreError
+     *    Thrown if the transaction resulted in an error.
+     */
+    async delete(object) {
+        return new Promise(resolve => {
+            resolve(object);
+        });
+    }
+    /**
+     * Retrieves an entity from the underlying datastore.
+     *
+     * @param <T>
+     *    The type of object to be retrieved.
+     * @param object
+     *    An object of type T that will be retrieved from the underlying data
+     *    store.  The object should contain the state required to retrieve the
+     *    corresponding entity.
+     * @returns
+     *    An object of type T that was retrieved from the underlying datastore.
+     * @throws DataStoreError
+     *    Thrown if the transaction resulted in an error.
+     */
+    async retrieve(object) {
+        return new Promise(resolve => {
+            resolve(object);
+        });
+    }
+    /**
+     * Updates an entity in the underlying datastore.
+     *
+     * @param <T>
+     *    The type of object to be updated.
+     * @param object
+     *    An object of type T that represents the entity to be updated.  The
+     *    object should contain the state required successfully update the
+     *    corresponding entity.
+     * @returns
+     *    An object of type T that was updated in the underlying datastore.
+     * @throws DataStoreError
+     *    Thrown if the transaction resulted in an error.
+     */
+    async update(object) {
+        return new Promise(resolve => {
+            resolve(object);
+        });
+    }
 }
 //# sourceMappingURL=DataStore.js.map

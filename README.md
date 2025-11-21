@@ -1,4 +1,4 @@
-# datastore-core-node
+# @summitstreet/datastore-core-node
 
 ## Table of Contents
 
@@ -17,6 +17,7 @@ The Core DataStore SDK for Node is a framework for building services that intera
 
 ## Prerequisites
 [Node.js](https://nodejs.org)
+[Docker Desktop](https://www.docker.com/products/docker-desktop)
 
 ## Usage
 
@@ -71,5 +72,6 @@ MAIN_COMMAND="s3" MAIN_S3_BUCKET="bucket" MAIN_S3_KEY="key" npm run dev-cli
 | Date | Version | Description |
 | --- | --- | --- |
 | 2025/11/18 | v1.0.0 | Initial release |
+| 2025/11/20 | v1.2.0 | NPM Registry Support |
 
 ## References
